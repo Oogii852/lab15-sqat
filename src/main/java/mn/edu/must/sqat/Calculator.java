@@ -24,7 +24,8 @@ public final class Calculator {
     }
 
     /**
-     * Бүхэл тоон хуваалт.
+     * Бүхэл тоон хуваалт. Java-гийн {@code /} операторын адил үр дүнг 0 руу таслана:
+     * divide(-7, 2) == -3, divide(7, -2) == -3 (floor биш тул -4 гарахгүй).
      *
      * @throws IllegalArgumentException b == 0 үед
      */
